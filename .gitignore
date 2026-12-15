@@ -1,0 +1,21 @@
+# Android
+local.properties
+.gradle/
+**/build/
+*.iml
+.idea/
+
+# Java / Spring Boot
+target/
+*.class
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE and system
+.DS_Store
+Thumbs.db
+# VS Code
+.vscode/
